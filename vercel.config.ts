@@ -1,9 +1,6 @@
-import { createMiddleware } from "@tanstack/react-start";
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
 
-// This file is intentionally minimal.
-// Vercel will use standard framework detection.
-
-export const config = {
-  // placeholder
-};
-
+export default defineConfig({
+  plugins: [react()],
+})
